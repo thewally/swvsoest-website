@@ -123,14 +123,14 @@
       "clublogo": "logos/BBBZ69Q.png",
       "clubrelatiecode": "BBBZ69Q",
       "doelpuntentegen": 14,
-      "doelpuntenvoor": 17,
-      "doelsaldo": 3,
+      "doelpuntenvoor": 24,
+      "doelsaldo": 10,
       "eigenteam": "false",
       "gelijk": 0,
-      "gespeeldewedstrijden": 4,
-      "gewonnen": 3,
+      "gespeeldewedstrijden": 5,
+      "gewonnen": 4,
       "positie": 3,
-      "punten": 9,
+      "punten": 12,
       "teamnaam": "Hoogland O14-3",
       "verliespunten": 0,
       "verloren": 1
@@ -152,22 +152,6 @@
       "verloren": 2
     },
     {
-      "clublogo": "logos/BBCB07P.png",
-      "clubrelatiecode": "BBCB07P",
-      "doelpuntentegen": 28,
-      "doelpuntenvoor": 4,
-      "doelsaldo": -24,
-      "eigenteam": "false",
-      "gelijk": 0,
-      "gespeeldewedstrijden": 4,
-      "gewonnen": 1,
-      "positie": 5,
-      "punten": 3,
-      "teamnaam": "CJVV O14-3",
-      "verliespunten": 0,
-      "verloren": 3
-    },
-    {
       "clublogo": "logos/BBCC78M.png",
       "clubrelatiecode": "BBCC78M",
       "doelpuntentegen": 15,
@@ -177,7 +161,7 @@
       "gelijk": 0,
       "gespeeldewedstrijden": 5,
       "gewonnen": 1,
-      "positie": 6,
+      "positie": 5,
       "punten": 3,
       "teamnaam": "Roda '46 O14-4",
       "verliespunten": 0,
@@ -193,9 +177,25 @@
       "gelijk": 0,
       "gespeeldewedstrijden": 5,
       "gewonnen": 1,
-      "positie": 7,
+      "positie": 6,
       "punten": 3,
       "teamnaam": "Hooglanderveen O14-2",
+      "verliespunten": 0,
+      "verloren": 4
+    },
+    {
+      "clublogo": "logos/BBCB07P.png",
+      "clubrelatiecode": "BBCB07P",
+      "doelpuntentegen": 35,
+      "doelpuntenvoor": 4,
+      "doelsaldo": -31,
+      "eigenteam": "false",
+      "gelijk": 0,
+      "gespeeldewedstrijden": 5,
+      "gewonnen": 1,
+      "positie": 7,
+      "punten": 3,
+      "teamnaam": "CJVV O14-3",
       "verliespunten": 0,
       "verloren": 4
     },
@@ -228,7 +228,7 @@
       "datumopgemaakt": "28 nov.",
       "eigenteam": "true",
       "first_seen": "2026-11-28T14:43:50.505468+01:00",
-      "last_seen": "2026-11-28T17:04:13.210953+01:00",
+      "last_seen": "2026-11-28T23:37:42.380592+01:00",
       "meer": "wedstrijd-informatie?wedstrijdcode=21136140&teamcode=304984&eigenwedstrijden=JA",
       "sportomschrijving": "Veld Algemeen/Zaterdag",
       "status": "Uitgespeeld",
@@ -259,7 +259,7 @@
       "datumopgemaakt": "21 nov.",
       "eigenteam": "true",
       "first_seen": "2026-11-21T16:13:03.302338+01:00",
-      "last_seen": "2026-11-28T17:04:13.210953+01:00",
+      "last_seen": "2026-11-28T23:37:42.380592+01:00",
       "meer": "wedstrijd-informatie?wedstrijdcode=21135120&teamcode=304984&eigenwedstrijden=JA",
       "sportomschrijving": "Veld Algemeen/Zaterdag",
       "status": "Uitgespeeld",
@@ -522,5 +522,5 @@
       "wedstrijddatum": "2026-09-05T09:45:00+0200"
     }
   ],
-  "updated_at": "2026-11-28T17:04:13.210953+01:00"
+  "updated_at": "2026-11-28T23:37:42.380592+01:00"
 }
