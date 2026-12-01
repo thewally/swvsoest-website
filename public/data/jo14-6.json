@@ -87,6 +87,44 @@
     {
       "aanvangstijd": "09:45",
       "accommodatie": "Sportpark Zonnegloren",
+      "competitie": "0390 Onder 14 (2e fase)",
+      "competitiesoort": "regulier",
+      "datum": "19 dec.",
+      "kaledatum": "2026-12-19 00:00:00.00",
+      "klasse": "3e klasse (2e fase)",
+      "klassepoule": "3e klasse (2e fase) 12",
+      "kleedkamerscheidsrechter": "",
+      "kleedkamerthuisteam": "",
+      "kleedkameruitteam": "",
+      "locatie": "Veld",
+      "meer": "wedstrijd-informatie?wedstrijdcode=21135397&aantaldagen=365&teamcode=304987&eigenwedstrijden=JA&aantalregels=200",
+      "plaats": "SOEST",
+      "poule": "12",
+      "rijders": null,
+      "scheidsrechter": "",
+      "scheidsrechters": "",
+      "status": "Te spelen",
+      "teamnaam": "ST SO Soest/VVZ'49 O14-6",
+      "teamvolgorde": 2606,
+      "thuisteam": "ST SO Soest/VVZ'49 O14-6",
+      "thuisteamclubrelatiecode": "BBBZ168",
+      "thuisteamid": 304987,
+      "thuisteamlogo": "logos/BBBZ168.png",
+      "uitteam": "Roda '46 O14-5",
+      "uitteamclubrelatiecode": "BBCC78M",
+      "uitteamid": 311717,
+      "uitteamlogo": "logos/BBCC78M.png",
+      "veld": "veld 2",
+      "vertrektijd": "",
+      "verzameltijd": "09:15",
+      "wedstrijd": "ST SO Soest/VVZ'49 O14-6 - Roda '46 O14-5",
+      "wedstrijdcode": 21135397,
+      "wedstrijddatum": "2026-12-19T09:45:00+0100",
+      "wedstrijdnummer": 95199
+    },
+    {
+      "aanvangstijd": "09:45",
+      "accommodatie": "Sportpark Zonnegloren",
       "competitie": "B9420 Zwaluwen Jeugd Beker Onder 14 2e ronde",
       "competitiesoort": "beker",
       "datum": "23 jan.",
@@ -560,5 +598,5 @@
       "wedstrijddatum": "2026-09-05T12:00:00+0200"
     }
   ],
-  "updated_at": "2026-11-30T17:17:22.329468+01:00"
+  "updated_at": "2026-12-01T08:21:02.445788+01:00"
 }

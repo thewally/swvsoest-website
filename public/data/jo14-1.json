@@ -47,7 +47,7 @@
       "wedstrijdnummer": 96119
     },
     {
-      "aanvangstijd": "11:15",
+      "aanvangstijd": "09:45",
       "accommodatie": "Sportpark Bosstraat-Oost",
       "competitie": "B9410 Zwaluwen Jeugd Beker Onder 14 1e ronde",
       "competitiesoort": "beker",
@@ -76,12 +76,12 @@
       "uitteamclubrelatiecode": "BBCZ09B",
       "uitteamid": 385279,
       "uitteamlogo": "logos/BBCZ09B.png",
-      "veld": "veld 2-SO Soest",
+      "veld": "veld 3-SO Soest",
       "vertrektijd": "",
       "verzameltijd": "",
       "wedstrijd": "ST SO Soest/VVZ'49 O14-1 - SCPB'22 O14-2",
       "wedstrijdcode": 21285397,
-      "wedstrijddatum": "2027-01-23T11:15:00+0100",
+      "wedstrijddatum": "2027-01-23T09:45:00+0100",
       "wedstrijdnummer": 123408
     }
   ],
@@ -228,7 +228,7 @@
       "datumopgemaakt": "28 nov.",
       "eigenteam": "true",
       "first_seen": "2026-11-28T17:04:13.210953+01:00",
-      "last_seen": "2026-11-30T17:17:22.329468+01:00",
+      "last_seen": "2026-12-01T08:21:02.445788+01:00",
       "meer": "wedstrijd-informatie?wedstrijdcode=21136378&teamcode=289917&eigenwedstrijden=JA",
       "sportomschrijving": "Veld Algemeen/Zaterdag",
       "status": "Uitgespeeld",
@@ -553,5 +553,5 @@
       "wedstrijddatum": "2026-09-05T13:00:00+0200"
     }
   ],
-  "updated_at": "2026-11-30T17:17:22.329468+01:00"
+  "updated_at": "2026-12-01T08:21:02.445788+01:00"
 }
