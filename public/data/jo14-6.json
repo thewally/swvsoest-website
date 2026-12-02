@@ -78,7 +78,7 @@
       "uitteamlogo": "logos/BBCC83K.png",
       "veld": "veld 2",
       "vertrektijd": "",
-      "verzameltijd": "10:30",
+      "verzameltijd": "10:45",
       "wedstrijd": "ST SO Soest/VVZ'49 O14-6 - IJsselmeervogels O14-3",
       "wedstrijdcode": 21135583,
       "wedstrijddatum": "2026-12-12T11:15:00+0100",
@@ -598,5 +598,5 @@
       "wedstrijddatum": "2026-09-05T12:00:00+0200"
     }
   ],
-  "updated_at": "2026-12-01T08:21:02.445788+01:00"
+  "updated_at": "2026-12-02T15:10:56.268397+01:00"
 }

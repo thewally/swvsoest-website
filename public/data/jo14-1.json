@@ -25,8 +25,8 @@
       "plaats": "SOEST",
       "poule": "B",
       "rijders": null,
-      "scheidsrechter": "",
-      "scheidsrechters": "",
+      "scheidsrechter": "P.C. (Pieter) de Gier",
+      "scheidsrechters": "P.C. (Pieter) de Gier (Scheidsrechter)",
       "status": "Te spelen",
       "teamnaam": "ST SO Soest/VVZ'49 O14-1",
       "teamvolgorde": 2601,
@@ -228,7 +228,7 @@
       "datumopgemaakt": "28 nov.",
       "eigenteam": "true",
       "first_seen": "2026-11-28T17:04:13.210953+01:00",
-      "last_seen": "2026-12-01T08:21:02.445788+01:00",
+      "last_seen": "2026-12-02T15:10:56.268397+01:00",
       "meer": "wedstrijd-informatie?wedstrijdcode=21136378&teamcode=289917&eigenwedstrijden=JA",
       "sportomschrijving": "Veld Algemeen/Zaterdag",
       "status": "Uitgespeeld",
@@ -553,5 +553,5 @@
       "wedstrijddatum": "2026-09-05T13:00:00+0200"
     }
   ],
-  "updated_at": "2026-12-01T08:21:02.445788+01:00"
+  "updated_at": "2026-12-02T15:10:56.268397+01:00"
 }
