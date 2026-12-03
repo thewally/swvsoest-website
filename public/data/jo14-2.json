@@ -39,7 +39,7 @@
       "uitteamid": 304979,
       "uitteamlogo": "logos/BBBZ168.png",
       "veld": "veld 2-IJsselmeervogels",
-      "vertrektijd": "",
+      "vertrektijd": "10:30",
       "verzameltijd": "",
       "wedstrijd": "IJsselmeervogels O14-2 - ST SO Soest/VVZ'49 O14-2",
       "wedstrijdcode": 21135051,
@@ -266,7 +266,7 @@
       "datumopgemaakt": "28 nov.",
       "eigenteam": "true",
       "first_seen": "2026-11-28T14:43:50.505468+01:00",
-      "last_seen": "2026-12-02T15:10:56.268397+01:00",
+      "last_seen": "2026-12-03T19:31:30.492528+01:00",
       "meer": "wedstrijd-informatie?wedstrijdcode=21135209&teamcode=304979&eigenwedstrijden=JA",
       "sportomschrijving": "Veld Algemeen/Zaterdag",
       "status": "Uitgespeeld",
@@ -560,5 +560,5 @@
       "wedstrijddatum": "2026-09-05T10:10:00+0200"
     }
   ],
-  "updated_at": "2026-12-02T15:10:56.268397+01:00"
+  "updated_at": "2026-12-03T19:31:30.492528+01:00"
 }

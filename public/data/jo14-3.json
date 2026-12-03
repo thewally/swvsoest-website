@@ -25,8 +25,8 @@
       "plaats": "LOOSDRECHT",
       "poule": "11",
       "rijders": "",
-      "scheidsrechter": "",
-      "scheidsrechters": "",
+      "scheidsrechter": "V.F. (Valentijn) Warringa",
+      "scheidsrechters": "V.F. (Valentijn) Warringa (Scheidsrechter)",
       "status": "Te spelen",
       "teamnaam": "ST SO Soest/VVZ'49 O14-3",
       "teamvolgorde": 2603,
@@ -228,7 +228,7 @@
       "datumopgemaakt": "28 nov.",
       "eigenteam": "true",
       "first_seen": "2026-11-28T14:43:50.505468+01:00",
-      "last_seen": "2026-12-02T15:10:56.268397+01:00",
+      "last_seen": "2026-12-03T19:31:30.492528+01:00",
       "meer": "wedstrijd-informatie?wedstrijdcode=21135401&teamcode=304982&eigenwedstrijden=JA",
       "sportomschrijving": "Veld Algemeen/Zaterdag",
       "status": "Uitgespeeld",
@@ -522,5 +522,5 @@
       "wedstrijddatum": "2026-09-05T16:45:00+0200"
     }
   ],
-  "updated_at": "2026-12-02T15:10:56.268397+01:00"
+  "updated_at": "2026-12-03T19:31:30.492528+01:00"
 }
