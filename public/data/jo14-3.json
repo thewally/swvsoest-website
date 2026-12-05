@@ -88,6 +88,38 @@
   "slug": "jo14-3",
   "stand": [
     {
+      "clublogo": "logos/BBCC346.png",
+      "clubrelatiecode": "BBCC346",
+      "doelpuntentegen": 21,
+      "doelpuntenvoor": 26,
+      "doelsaldo": 5,
+      "eigenteam": "false",
+      "gelijk": 1,
+      "gespeeldewedstrijden": 6,
+      "gewonnen": 4,
+      "positie": 1,
+      "punten": 13,
+      "teamnaam": "Wasmeer O14-2",
+      "verliespunten": 0,
+      "verloren": 1
+    },
+    {
+      "clublogo": "logos/BBCC184.png",
+      "clubrelatiecode": "BBCC184",
+      "doelpuntentegen": 3,
+      "doelpuntenvoor": 34,
+      "doelsaldo": 31,
+      "eigenteam": "false",
+      "gelijk": 0,
+      "gespeeldewedstrijden": 5,
+      "gewonnen": 4,
+      "positie": 2,
+      "punten": 12,
+      "teamnaam": "Altius O14-2",
+      "verliespunten": 0,
+      "verloren": 1
+    },
+    {
       "clublogo": "logos/BBBZ168.png",
       "clubrelatiecode": "BBBZ168",
       "doelpuntentegen": 11,
@@ -97,41 +129,9 @@
       "gelijk": 0,
       "gespeeldewedstrijden": 5,
       "gewonnen": 4,
-      "positie": 1,
+      "positie": 3,
       "punten": 12,
       "teamnaam": "ST SO Soest/VVZ'49 O14-3",
-      "verliespunten": 0,
-      "verloren": 1
-    },
-    {
-      "clublogo": "logos/BBCC346.png",
-      "clubrelatiecode": "BBCC346",
-      "doelpuntentegen": 19,
-      "doelpuntenvoor": 23,
-      "doelsaldo": 4,
-      "eigenteam": "false",
-      "gelijk": 1,
-      "gespeeldewedstrijden": 5,
-      "gewonnen": 3,
-      "positie": 2,
-      "punten": 10,
-      "teamnaam": "Wasmeer O14-2",
-      "verliespunten": 0,
-      "verloren": 1
-    },
-    {
-      "clublogo": "logos/BBCC184.png",
-      "clubrelatiecode": "BBCC184",
-      "doelpuntentegen": 3,
-      "doelpuntenvoor": 25,
-      "doelsaldo": 22,
-      "eigenteam": "false",
-      "gelijk": 0,
-      "gespeeldewedstrijden": 4,
-      "gewonnen": 3,
-      "positie": 3,
-      "punten": 9,
-      "teamnaam": "Altius O14-2",
       "verliespunten": 0,
       "verloren": 1
     },
@@ -154,34 +154,34 @@
     {
       "clublogo": "logos/BBBZ06Z.png",
       "clubrelatiecode": "BBBZ06Z",
-      "doelpuntentegen": 21,
+      "doelpuntentegen": 30,
       "doelpuntenvoor": 18,
-      "doelsaldo": -3,
+      "doelsaldo": -12,
       "eigenteam": "false",
       "gelijk": 0,
-      "gespeeldewedstrijden": 5,
+      "gespeeldewedstrijden": 6,
       "gewonnen": 2,
       "positie": 5,
       "punten": 6,
       "teamnaam": "Jonathan O14-4",
       "verliespunten": 0,
-      "verloren": 3
+      "verloren": 4
     },
     {
       "clublogo": "logos/FJQB25X.png",
       "clubrelatiecode": "FJQB25X",
-      "doelpuntentegen": 14,
-      "doelpuntenvoor": 5,
-      "doelsaldo": -9,
+      "doelpuntentegen": 17,
+      "doelpuntenvoor": 7,
+      "doelsaldo": -10,
       "eigenteam": "false",
       "gelijk": 1,
-      "gespeeldewedstrijden": 4,
+      "gespeeldewedstrijden": 5,
       "gewonnen": 1,
       "positie": 6,
       "punten": 4,
       "teamnaam": "Bilt De FC O14-4",
       "verliespunten": 0,
-      "verloren": 2
+      "verloren": 3
     },
     {
       "clublogo": "logos/BBCC54C.png",
@@ -228,7 +228,7 @@
       "datumopgemaakt": "28 nov.",
       "eigenteam": "true",
       "first_seen": "2026-11-28T14:43:50.505468+01:00",
-      "last_seen": "2026-12-05T00:34:50.919702+01:00",
+      "last_seen": "2026-12-05T14:52:47.046902+01:00",
       "meer": "wedstrijd-informatie?wedstrijdcode=21135401&teamcode=304982&eigenwedstrijden=JA",
       "sportomschrijving": "Veld Algemeen/Zaterdag",
       "status": "Uitgespeeld",
@@ -522,5 +522,5 @@
       "wedstrijddatum": "2026-09-05T16:45:00+0200"
     }
   ],
-  "updated_at": "2026-12-05T00:34:50.919702+01:00"
+  "updated_at": "2026-12-05T14:52:47.046902+01:00"
 }
