@@ -138,15 +138,15 @@
     {
       "clublogo": "logos/BBCC08V.png",
       "clubrelatiecode": "BBCC08V",
-      "doelpuntentegen": 8,
-      "doelpuntenvoor": 12,
-      "doelsaldo": 4,
+      "doelpuntentegen": 9,
+      "doelpuntenvoor": 16,
+      "doelsaldo": 7,
       "eigenteam": "false",
       "gelijk": 2,
-      "gespeeldewedstrijden": 5,
-      "gewonnen": 2,
+      "gespeeldewedstrijden": 6,
+      "gewonnen": 3,
       "positie": 4,
-      "punten": 8,
+      "punten": 11,
       "teamnaam": "DOSC O14-2",
       "verliespunten": 0,
       "verloren": 1
@@ -186,18 +186,18 @@
     {
       "clublogo": "logos/BBCC54C.png",
       "clubrelatiecode": "BBCC54C",
-      "doelpuntentegen": 26,
-      "doelpuntenvoor": 13,
-      "doelsaldo": -13,
+      "doelpuntentegen": 30,
+      "doelpuntenvoor": 14,
+      "doelsaldo": -16,
       "eigenteam": "false",
       "gelijk": 0,
-      "gespeeldewedstrijden": 4,
+      "gespeeldewedstrijden": 5,
       "gewonnen": 1,
       "positie": 7,
       "punten": 3,
       "teamnaam": "SDO O14-3",
       "verliespunten": 0,
-      "verloren": 3
+      "verloren": 4
     },
     {
       "clublogo": "logos/BBCC86N.png",
@@ -228,7 +228,7 @@
       "datumopgemaakt": "28 nov.",
       "eigenteam": "true",
       "first_seen": "2026-11-28T14:43:50.505468+01:00",
-      "last_seen": "2026-12-05T14:52:47.046902+01:00",
+      "last_seen": "2026-12-05T23:52:27.716315+01:00",
       "meer": "wedstrijd-informatie?wedstrijdcode=21135401&teamcode=304982&eigenwedstrijden=JA",
       "sportomschrijving": "Veld Algemeen/Zaterdag",
       "status": "Uitgespeeld",
@@ -522,5 +522,5 @@
       "wedstrijddatum": "2026-09-05T16:45:00+0200"
     }
   ],
-  "updated_at": "2026-12-05T14:52:47.046902+01:00"
+  "updated_at": "2026-12-05T23:52:27.716315+01:00"
 }
