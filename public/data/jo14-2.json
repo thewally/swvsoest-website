@@ -25,8 +25,8 @@
       "plaats": "SOEST",
       "poule": "06",
       "rijders": null,
-      "scheidsrechter": "",
-      "scheidsrechters": "",
+      "scheidsrechter": "RJ (Robert Jan) Boers",
+      "scheidsrechters": "RJ (Robert Jan) Boers (Scheidsrechter)",
       "status": "Te spelen",
       "teamnaam": "ST SO Soest/VVZ'49 O14-2",
       "teamvolgorde": 2602,
@@ -90,18 +90,18 @@
     {
       "clublogo": "logos/BBCC86N.png",
       "clubrelatiecode": "BBCC86N",
-      "doelpuntentegen": 8,
-      "doelpuntenvoor": 17,
-      "doelsaldo": 9,
+      "doelpuntentegen": 11,
+      "doelpuntenvoor": 19,
+      "doelsaldo": 8,
       "eigenteam": "false",
       "gelijk": 1,
-      "gespeeldewedstrijden": 5,
+      "gespeeldewedstrijden": 6,
       "gewonnen": 4,
       "positie": 1,
       "punten": 13,
       "teamnaam": "Victoria O14-3",
       "verliespunten": 0,
-      "verloren": 0
+      "verloren": 1
     },
     {
       "clublogo": "logos/BBBZ69Q.png",
@@ -120,6 +120,22 @@
       "verloren": 1
     },
     {
+      "clublogo": "logos/BBCC40F.png",
+      "clubrelatiecode": "BBCC40F",
+      "doelpuntentegen": 16,
+      "doelpuntenvoor": 19,
+      "doelsaldo": 3,
+      "eigenteam": "false",
+      "gelijk": 0,
+      "gespeeldewedstrijden": 6,
+      "gewonnen": 4,
+      "positie": 3,
+      "punten": 12,
+      "teamnaam": "Baarn sv O14-1",
+      "verliespunten": 0,
+      "verloren": 2
+    },
+    {
       "clublogo": "logos/BBCC08V.png",
       "clubrelatiecode": "BBCC08V",
       "doelpuntentegen": 16,
@@ -129,25 +145,9 @@
       "gelijk": 1,
       "gespeeldewedstrijden": 6,
       "gewonnen": 3,
-      "positie": 3,
+      "positie": 4,
       "punten": 10,
       "teamnaam": "DOSC O14-1",
-      "verliespunten": 0,
-      "verloren": 2
-    },
-    {
-      "clublogo": "logos/BBCC40F.png",
-      "clubrelatiecode": "BBCC40F",
-      "doelpuntentegen": 14,
-      "doelpuntenvoor": 16,
-      "doelsaldo": 2,
-      "eigenteam": "false",
-      "gelijk": 0,
-      "gespeeldewedstrijden": 5,
-      "gewonnen": 3,
-      "positie": 4,
-      "punten": 9,
-      "teamnaam": "Baarn sv O14-1",
       "verliespunten": 0,
       "verloren": 2
     },
@@ -228,7 +228,7 @@
       "datumopgemaakt": "5 dec.",
       "eigenteam": "true",
       "first_seen": "2026-12-05T14:52:47.046902+01:00",
-      "last_seen": "2026-12-05T23:52:27.716315+01:00",
+      "last_seen": "2026-12-06T15:00:01.203760+01:00",
       "meer": "wedstrijd-informatie?wedstrijdcode=21135051&teamcode=304979&eigenwedstrijden=JA",
       "sportomschrijving": "Veld Algemeen/Zaterdag",
       "status": "Uitgespeeld",
@@ -553,5 +553,5 @@
       "wedstrijddatum": "2026-09-05T10:10:00+0200"
     }
   ],
-  "updated_at": "2026-12-05T23:52:27.716315+01:00"
+  "updated_at": "2026-12-06T15:00:01.203760+01:00"
 }
