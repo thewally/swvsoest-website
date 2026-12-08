@@ -88,6 +88,22 @@
   "slug": "jo14-2",
   "stand": [
     {
+      "clublogo": "logos/BBBZ69Q.png",
+      "clubrelatiecode": "BBBZ69Q",
+      "doelpuntentegen": 12,
+      "doelpuntenvoor": 29,
+      "doelsaldo": 17,
+      "eigenteam": "false",
+      "gelijk": 0,
+      "gespeeldewedstrijden": 6,
+      "gewonnen": 5,
+      "positie": 1,
+      "punten": 15,
+      "teamnaam": "Hoogland O14-2",
+      "verliespunten": 0,
+      "verloren": 1
+    },
+    {
       "clublogo": "logos/BBCC86N.png",
       "clubrelatiecode": "BBCC86N",
       "doelpuntentegen": 11,
@@ -97,25 +113,9 @@
       "gelijk": 1,
       "gespeeldewedstrijden": 6,
       "gewonnen": 4,
-      "positie": 1,
+      "positie": 2,
       "punten": 13,
       "teamnaam": "Victoria O14-3",
-      "verliespunten": 0,
-      "verloren": 1
-    },
-    {
-      "clublogo": "logos/BBBZ69Q.png",
-      "clubrelatiecode": "BBBZ69Q",
-      "doelpuntentegen": 11,
-      "doelpuntenvoor": 26,
-      "doelsaldo": 15,
-      "eigenteam": "false",
-      "gelijk": 0,
-      "gespeeldewedstrijden": 5,
-      "gewonnen": 4,
-      "positie": 2,
-      "punten": 12,
-      "teamnaam": "Hoogland O14-2",
       "verliespunten": 0,
       "verloren": 1
     },
@@ -186,18 +186,18 @@
     {
       "clublogo": "logos/BBBZ81O.png",
       "clubrelatiecode": "BBBZ81O",
-      "doelpuntentegen": 18,
-      "doelpuntenvoor": 4,
-      "doelsaldo": -14,
+      "doelpuntentegen": 21,
+      "doelpuntenvoor": 5,
+      "doelsaldo": -16,
       "eigenteam": "false",
       "gelijk": 0,
-      "gespeeldewedstrijden": 4,
+      "gespeeldewedstrijden": 5,
       "gewonnen": 1,
       "positie": 7,
       "punten": 3,
       "teamnaam": "BFC O14-3",
       "verliespunten": 0,
-      "verloren": 3
+      "verloren": 4
     },
     {
       "clublogo": "logos/BBBZ168.png",
@@ -228,7 +228,7 @@
       "datumopgemaakt": "5 dec.",
       "eigenteam": "true",
       "first_seen": "2026-12-05T14:52:47.046902+01:00",
-      "last_seen": "2026-12-07T17:26:33.849107+01:00",
+      "last_seen": "2026-12-08T06:28:39.450563+01:00",
       "meer": "wedstrijd-informatie?wedstrijdcode=21135051&teamcode=304979&eigenwedstrijden=JA",
       "sportomschrijving": "Veld Algemeen/Zaterdag",
       "status": "Uitgespeeld",
@@ -553,5 +553,5 @@
       "wedstrijddatum": "2026-09-05T10:10:00+0200"
     }
   ],
-  "updated_at": "2026-12-07T17:26:33.849107+01:00"
+  "updated_at": "2026-12-08T06:28:39.450563+01:00"
 }
