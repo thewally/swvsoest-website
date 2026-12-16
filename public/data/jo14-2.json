@@ -40,7 +40,7 @@
       "uitteamlogo": "logos/BBBZ81O.png",
       "veld": "veld 1-SO Soest",
       "vertrektijd": "",
-      "verzameltijd": "12:15",
+      "verzameltijd": "08:45",
       "wedstrijd": "ST SO Soest/VVZ'49 O14-2 - BFC O14-3",
       "wedstrijdcode": 21134691,
       "wedstrijddatum": "2026-12-19T09:45:00+0100",
@@ -190,7 +190,7 @@
       "datumopgemaakt": "12 dec.",
       "eigenteam": "true",
       "first_seen": "2026-12-12T21:13:56.247244+01:00",
-      "last_seen": "2026-12-14T22:44:58.926276+01:00",
+      "last_seen": "2026-12-16T01:48:14.781417+01:00",
       "meer": "wedstrijd-informatie?wedstrijdcode=21134853&teamcode=304979&eigenwedstrijden=JA",
       "sportomschrijving": "Veld Algemeen/Zaterdag",
       "status": "Uitgespeeld",
@@ -546,5 +546,5 @@
       "wedstrijddatum": "2026-09-05T10:10:00+0200"
     }
   ],
-  "updated_at": "2026-12-14T22:44:58.926276+01:00"
+  "updated_at": "2026-12-16T01:48:14.781417+01:00"
 }
