@@ -16,11 +16,6 @@
       "teamnaam": "ST SO Soest/VVZ'49 O14-3"
     },
     {
-      "slug": "jo14-4",
-      "teamcode": 304984,
-      "teamnaam": "ST SO Soest/VVZ'49 O14-4"
-    },
-    {
       "slug": "jo14-5",
       "teamcode": 304986,
       "teamnaam": "ST SO Soest/VVZ'49 O14-5"
@@ -31,5 +26,5 @@
       "teamnaam": "ST SO Soest/VVZ'49 O14-6"
     }
   ],
-  "updated_at": "2026-12-26T12:19:21.387251+01:00"
+  "updated_at": "2026-12-26T15:01:27.266695+01:00"
 }
